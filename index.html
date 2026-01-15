@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noah's Comic World | 诺亚的漫画世界</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Updated Fonts: Ma Shan Zheng for titles, Noto Sans SC for body -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <h1>Noah's Comics</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">书架 (Bookshelf)</a></li>
+                <li><a href="about.html">关于我 (About Me)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>欢迎来到诺亚的奇幻世界!</h2>
+                <p class="subtitle">Welcome to Noah's Amazing World of Comics!<br>这里存放着我所有的冒险故事，快打开一本看看吧！</p>
+            </div>
+        </section>
+
+        <section class="bookshelf-container">
+            <h3>📖 我的书架 (My Bookshelf)</h3>
+            <div id="books-grid" class="books-grid">
+                <!-- Books will be injected here by JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Noah's Comic World. <br> Crafted with ❤️ for creativity.</p>
+    </footer>
+
+    <script src="js/books-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

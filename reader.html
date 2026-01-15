@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reading - Noah's Comic World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reader.css">
+</head>
+
+<body>
+    <header class="reader-header">
+        <a href="index.html" class="back-btn">← 回到书架 (Back)</a>
+        <h1 id="book-title">Loading...</h1>
+        <div class="page-indicator">Page <span id="current-page">1</span> / <span id="total-pages">--</span></div>
+    </header>
+
+    <main class="reader-container">
+        <div class="reader-area">
+            <button id="prev-btn" class="nav-btn prev" aria-label="Previous Page">❮</button>
+
+            <div class="page-display">
+                <div id="page-loader" class="loader">Loading...</div>
+                <img id="current-image" src="" alt="Comic Page" class="comic-page">
+            </div>
+
+            <button id="next-btn" class="nav-btn next" aria-label="Next Page">❯</button>
+        </div>
+
+        <div class="reader-controls">
+            <p>💡 Tip: You can use Left/Right arrow keys to flip pages!</p>
+        </div>
+
+        <section class="comments-section">
+            <h3>💬 读者留言 (Comments)</h3>
+            <div class="giscus-container">
+                <!-- 
+                     GISCUS COMMENT SETUP
+                     1. Deploy this site to GitHub Pages.
+                     2. Go to giscus.app (https://giscus.app) to get your configuration.
+                     3. Uncomment the script below and replace the data properties with your own.
+                -->
+
+                <!-- 
+                <script src="https://giscus.app/client.js"
+                    data-repo="[ENTER_REPO_HERE]"
+                    data-repo-id="[ENTER_REPO_ID_HERE]"
+                    data-category="Announcements"
+                    data-category-id="[ENTER_CATEGORY_ID_HERE]"
+                    data-mapping="pathname"
+                    data-strict="0"
+                    data-reactions-enabled="1"
+                    data-emit-metadata="0"
+                    data-input-position="bottom"
+                    data-theme="light"
+                    data-lang="zh-CN"
+                    crossorigin="anonymous"
+                    async>
+                </script> 
+                -->
+
+                <!-- Placeholder Message for Local/Unconfigured State -->
+                <div class="setup-notice"
+                    style="padding: 2rem; background: #fff; border-radius: 12px; border: 2px dashed #e0e0e0; text-align: center;">
+                    <h4 style="color: #95a5a6; margin-bottom: 0.5rem; font-family: var(--font-body);">💬 Comments need
+                        setup</h4>
+                    <p style="color: #95a5a6; font-size: 0.9rem;">
+                        To enable comments, please deploy to GitHub and configure Giscus.<br>
+                        (See <code>walkthrough.md</code> for details)
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/books-data.js"></script>
+    <script src="js/reader.js"></script>
+</body>
+
+</html>
